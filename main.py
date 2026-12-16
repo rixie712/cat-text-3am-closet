@@ -1,6 +1,6 @@
 import os
 
-# Do Not Open The Closet, first draft after team review.
+# Do Not Open The Closet, revised after team review.
 ENTRY = "I stared into the closet for 40 minutes. Do not open it. Also my bowl's middle is empty, so technically I am starving."
 
 
